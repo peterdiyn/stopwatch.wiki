@@ -7,3 +7,5 @@ A stopwatch special watch designed to measure the amount of time taken to comple
 ![flow chart](https://github.com/peterdiyn/stopwatch/blob/main/flow%20chart%201.png)
 
 ![use cases](https://github.com/peterdiyn/stopwatch/blob/main/user%20case%20diagram.png)
+
+![sequence diagram](https://github.com/peterdiyn/stopwatch/blob/main/sequence%20diagram.png)
