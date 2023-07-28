@@ -4,4 +4,4 @@ A stopwatch special watch designed to measure the amount of time taken to comple
 
 ![data flow diagram](https://github.com/peterdiyn/stopwatch/blob/main/data%20flow%20diagram.png)
 
-![flow chart](https://github.com/peterdiyn/stopwatch/blob/main/flow%20chart.png)
+![flow chart](https://github.com/peterdiyn/stopwatch/blob/main/flow%20chart%201.png)
